@@ -70,14 +70,14 @@ Our learning section features carefully curated playlists:
 ## 🚀 Getting Started
 
 ### Prerequisites
-- Node.js (v16 or higher)
+- Node.js 20 or higher
 - npm or yarn package manager
 
 ### Installation
 
 1. **Clone the Repository**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/shubhamk0205/Hint-Hub.git
    cd Hint-Hub
    ```
 
@@ -95,10 +95,13 @@ Our learning section features carefully curated playlists:
    Open your browser and navigate to `http://localhost:8080`
 
 ### Configuration
-The application is pre-configured with:
-- **OpenRouter API**: AI-powered code analysis, with the model set by `VITE_OPENROUTER_MODEL`
-- **No Additional Setup**: Ready to use out of the box
-- **Secure Environment**: All interactions remain private and secure
+Copy `.env.example` to `.env` and add your own [OpenRouter](https://openrouter.ai/keys) key:
+
+```bash
+cp .env.example .env
+```
+
+The app runs without a key, but the AI features need one. Vite puts every `VITE_*` value into the browser bundle, so use a key with a low spending limit and never commit `.env`.
 
 ## 🛠️ Technology Stack
 
@@ -153,23 +156,11 @@ Monitor your advancement and celebrate your learning journey.
 
 ## 🤝 Contributing
 
-We welcome contributions! Here are two ways to contribute:
-
-### **Direct GitHub Editing**
-1. Navigate to the desired file in the repository
-2. Click the "Edit" button (pencil icon)
-3. Make your changes
-4. Commit and save directly from GitHub
-
-### **Using GitHub Codespaces**
-1. Click the "Code" button on the main repository page
-2. Select the "Codespaces" tab
-3. Click "New codespace" to launch a development environment
-4. Edit files and commit your changes
+Contributions are welcome, including your first one. Read [CONTRIBUTING.md](CONTRIBUTING.md) for setup and the pull request process, then pick a [good first issue](https://github.com/shubhamk0205/Hint-Hub/labels/good%20first%20issue).
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 🆘 Support
 

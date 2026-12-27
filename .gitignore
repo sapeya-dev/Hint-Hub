@@ -24,3 +24,8 @@ dist-ssr
 *.sw?
 leetcode-companywise-interview-questions
 .vercel
+
+# Local secrets
+.env
+.env.*
+!.env.example
