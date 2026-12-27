@@ -96,7 +96,7 @@ Our learning section features carefully curated playlists:
 
 ### Configuration
 The application is pre-configured with:
-- **OpenRouter API**: AI-powered code analysis using Claude 3.5 Sonnet
+- **OpenRouter API**: AI-powered code analysis, with the model set by `VITE_OPENROUTER_MODEL`
 - **No Additional Setup**: Ready to use out of the box
 - **Secure Environment**: All interactions remain private and secure
 
@@ -105,7 +105,7 @@ The application is pre-configured with:
 - **Frontend**: React 18 with TypeScript
 - **Styling**: Tailwind CSS with shadcn/ui components
 - **Build Tool**: Vite for fast development and optimized builds
-- **AI Integration**: OpenRouter API with Claude 3.5 Sonnet
+- **AI Integration**: OpenRouter API, with the model set by `VITE_OPENROUTER_MODEL`
 - **State Management**: React hooks and localStorage for persistence
 - **Routing**: React Router for seamless navigation
 
